@@ -1,0 +1,23 @@
+{
+    "stinkOffset":-16,
+    "beginButton":[1080,600],
+    "dragToPosition":[1080,300],
+    "liftingPosition":[1080,600],
+    "fishingButton":[1080,600],
+    "againButton":[950,650],
+    "WatchRange":{
+        "position1":[825,95],
+        "position2":[835,110]
+    },
+    "AgainRange":{
+        "position1":[925,620],
+        "position2":[930,630]
+    },
+    "StinkyRange":{
+        "position1":[414,380],
+        "position2":[416,410]
+    },
+    "stinkColor":[240,203,113],
+    "slowColor":[99,77,66],
+    "againColor":[255, 203, 90]
+}
